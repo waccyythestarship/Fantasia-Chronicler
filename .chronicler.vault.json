@@ -16,14 +16,20 @@
     },
     "headingFont": "\"Cinzel\", serif",
     "bodyFont": "\"Spectral\", serif",
+    "editorFont": "\"IBM Plex Mono\", monospace",
     "fontSize": 100,
     "sidebarWidth": 300,
+    "isSidebarVisible": true,
     "isTocVisible": true,
     "areInfoboxTagsVisible": true,
     "areFooterTagsVisible": false,
     "areLinkPreviewsEnabled": true,
     "areMapPreviewsEnabled": true,
     "showImages": true,
-    "showExternalFiles": false
+    "showExternalFiles": false,
+    "imageImportLocation": "folder",
+    "imageImportDir": "images",
+    "promptForImageName": false,
+    "welcomeBanner": "default"
   }
 }
